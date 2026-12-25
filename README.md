@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hello, I'm FrozenGadget53
 
-<!--
-**FrozenGadget53/FrozenGadget53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer · Writing about what I build
 
-Here are some ideas to get you started:
+I'm a cloud engineer. Thinking in code. Writing from Nanjing, China.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+
+- Java & Kotlin, Lua, JavaScript, Julia, C#, JavaScript & Node.js
+
+## Spoken languages
+
+- Slovak & Spanish speaker
+
+## Right now
+
+- 📍 Around Nanjing, China
+- 🧪 Exploring debugging
+
+## Quick intro
+
+- 🗣️ Japanese & Russian speaker
+- 🔭 Currently building a weekend experiment
+
+_Thanks for reading — feel free to look around._
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
